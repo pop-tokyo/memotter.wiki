@@ -26,7 +26,7 @@
 2. 画像をshareできる
 3. リフレッシュできる
 4. タグ付け
-
+5. 編集
 ---
 ![asset](https://user-images.githubusercontent.com/19648958/62829235-26fdcf80-bc34-11e9-8110-66b268b84bdf.jpeg)
 
