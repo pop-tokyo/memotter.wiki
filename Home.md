@@ -1,1 +1,2 @@
-Welcome to the memotter wiki!
+* [[MVP]]
+* [[FRONT]]
